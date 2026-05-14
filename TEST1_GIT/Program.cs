@@ -10,6 +10,7 @@ namespace TEST1_GIT
     {
         static void Main(string[] args)
         {
+            string ss = "abcd"; //test 1234
         }
     }
 }
